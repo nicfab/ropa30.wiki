@@ -1,3 +1,5 @@
+*Italiano · [English](Managing-processing-activities)*
+
 # Gestire i trattamenti
 
 ## I due registri: titolare e responsabile

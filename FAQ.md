@@ -1,3 +1,5 @@
+*Italiano · [English](FAQ-en)*
+
 # Domande frequenti (FAQ)
 
 ## Dove sono salvati i miei dati?

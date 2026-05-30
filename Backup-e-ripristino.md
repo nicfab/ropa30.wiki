@@ -1,3 +1,5 @@
+*Italiano · [English](Backup-and-restore)*
+
 # Backup e ripristino
 
 ## A cosa serve il backup

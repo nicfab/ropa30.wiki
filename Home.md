@@ -1,3 +1,5 @@
+*Italiano · [English](Home-en)*
+
 # ropa30
 
 **ropa30** è un'applicazione web gratuita e open source per creare, aggiornare ed esportare il **Registro delle attività di trattamento** previsto dall'art. 30 del Regolamento (UE) 2016/679 (GDPR).

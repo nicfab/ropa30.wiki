@@ -1,3 +1,5 @@
+*Italiano · [English](Exporting-the-register)*
+
 # Esportare il registro
 
 ## Export documentale e backup JSON: la differenza

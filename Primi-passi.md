@@ -1,3 +1,5 @@
+*Italiano · [English](Getting-started)*
+
 # Primi passi
 
 ## Avvio e dati nel browser

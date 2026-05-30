@@ -1,3 +1,5 @@
+*Italiano · [English](Introduction)*
+
 # Introduzione
 
 ## Cos'è il registro delle attività di trattamento
