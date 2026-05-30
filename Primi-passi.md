@@ -17,7 +17,7 @@ Alla prima apertura, ropa30 propone due possibilità:
 
 ## Configurare il titolare
 
-Scegliendo *Inizia da zero* compili la schermata **Configura il registro**, che contiene i dati generali utilizzati per intestare e configurare il registro ex art. 30. I campi sono raggruppati in sezioni:
+Scegliendo _Inizia da zero_ compili la schermata **Configura il registro**, che contiene i dati generali utilizzati per intestare e configurare il registro ex art. 30. I campi sono raggruppati in sezioni:
 
 - **Titolare del trattamento**: denominazione, forma giuridica, codice fiscale, partita IVA, telefono.
 - **Indirizzo**: via, civico, CAP, città, provincia, paese.
@@ -39,7 +39,7 @@ Tutti gli altri campi sono utili per completare l'intestazione, ma non sono nece
 In ropa30 esistono **due nozioni di lingua distinte**, da non confondere:
 
 - la **lingua dell'interfaccia** è quella con cui vedi l'applicazione (menu, pulsanti, etichette). Si cambia dal selettore **Lingua** in alto a destra.
-- la **lingua del registro** è quella in cui rediggi i contenuti del registro. Si imposta nella sezione *Registro* della configurazione: puoi abilitarne una (Italiano o English) o entrambe, e indicare quale sia la **lingua principale**, usata per impostazione predefinita.
+- la **lingua del registro** è quella in cui rediggi i contenuti del registro. Si imposta nella sezione _Registro_ della configurazione: puoi abilitarne una (Italiano o English) o entrambe, e indicare quale sia la **lingua principale**, usata per impostazione predefinita.
 
 La lingua principale è usata come riferimento predefinito per la compilazione e la validazione dei contenuti essenziali del registro.
 
@@ -47,9 +47,11 @@ Abilitare entrambe le lingue del registro **non traduce automaticamente** i cont
 
 ## Il DPO
 
-Se l'organizzazione ha nominato un **Responsabile della protezione dei dati (DPO)**, spunta la casella *È stato nominato un DPO*: compariranno i campi per indicarne nome o denominazione, email e PEC.
+Se l'organizzazione ha nominato un **Responsabile della protezione dei dati (DPO)**, spunta la casella _È stato nominato un DPO_: compariranno i campi per indicarne nome o denominazione, email e PEC.
 
 Se il DPO non è stato nominato, lascia la casella deselezionata.
+
+Se indicato, i dati del DPO compaiono nell'intestazione del registro esportato (vedi **[Esportare il registro](Esportare-il-registro)**).
 
 ## Salvare e continuare
 
