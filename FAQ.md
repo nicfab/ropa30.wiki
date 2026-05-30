@@ -14,7 +14,7 @@ Gli accessi tecnici al sito possono generare i normali log di un server web, che
 
 ## Devo creare un account?
 
-No. ropa30 non richiede account, login o registrazione. È una scelta coerente con l'approccio *local-first*: i dati restano nel browser e non vengono sincronizzati sul cloud.
+No. ropa30 non richiede account, login o registrazione. È una scelta coerente con l'approccio _local-first_: i dati restano nel browser e non vengono sincronizzati sul cloud.
 
 ## Cosa succede se cambio browser o dispositivo?
 
@@ -34,7 +34,9 @@ Anche il **backup JSON non è cifrato**: va conservato come documento riservato 
 
 ## Posso usare ropa30 offline?
 
-Dopo il primo caricamento, ropa30 può essere disponibile anche senza connessione, se il browser ha mantenuto in cache i file dell'app. In ogni caso, considera l'uso online come modalità ordinaria e conserva sempre un **backup JSON** aggiornato.
+Sì. Dopo il primo caricamento con connessione, ropa30 funziona anche offline: i file dell'app vengono conservati dal browser e l'applicazione resta utilizzabile senza rete. I tuoi dati, del resto, sono già salvati localmente nel browser.
+
+Resta comunque buona pratica conservare un **backup JSON** aggiornato, indipendentemente dall'uso online o offline.
 
 ## In che lingue posso tenere il registro?
 
