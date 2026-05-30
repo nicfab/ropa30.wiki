@@ -1,0 +1,58 @@
+# Primi passi
+
+## Avvio e dati nel browser
+
+ropa30 si apre direttamente all'indirizzo [ropa30.eu](https://ropa30.eu): non occorre creare un account né installare nulla.
+
+I dati che inserisci vengono salvati nel **browser del dispositivo** che stai usando. Al primo utilizzo il browser potrebbe chiederti di consentire l'**archiviazione persistente**: concederla aiuta a ridurre il rischio che i dati vengano rimossi automaticamente per liberare spazio.
+
+Poiché i dati restano nel browser, ricorda fin da subito che dovrai **esportare periodicamente un backup JSON** per conservarli al sicuro (vedi **[Backup e ripristino](Backup-e-ripristino)**).
+
+## Due modi per iniziare
+
+Alla prima apertura, ropa30 propone due possibilità:
+
+- **Ho già un backup** — apre la selezione di un file JSON di backup e avvia il ripristino di un registro creato in precedenza, con una richiesta di conferma prima dell'importazione. Scegli questa opzione se stai riprendendo un lavoro già avviato o spostando il registro su un altro dispositivo.
+- **Inizia da zero** — apre la schermata di configurazione per creare un nuovo registro inserendo i dati del titolare.
+
+## Configurare il titolare
+
+Scegliendo *Inizia da zero* compili la schermata **Configura il registro**, che contiene i dati generali utilizzati per intestare e configurare il registro ex art. 30. I campi sono raggruppati in sezioni:
+
+- **Titolare del trattamento**: denominazione, forma giuridica, codice fiscale, partita IVA, telefono.
+- **Indirizzo**: via, civico, CAP, città, provincia, paese.
+- **Contatti**: email, PEC, sito web.
+- **Responsabile della protezione dei dati (DPO)**: vedi sezione dedicata più sotto.
+- **Registro**: lingue del registro e lingua principale.
+
+I **campi obbligatori** per salvare sono soltanto quattro:
+
+- la **denominazione** del titolare;
+- la **città**;
+- il **Paese**;
+- almeno una **lingua del registro**.
+
+Tutti gli altri campi sono utili per completare l'intestazione, ma non sono necessari per salvare: puoi compilarli subito o in un secondo momento.
+
+## Lingua dell'interfaccia e lingua del registro
+
+In ropa30 esistono **due nozioni di lingua distinte**, da non confondere:
+
+- la **lingua dell'interfaccia** è quella con cui vedi l'applicazione (menu, pulsanti, etichette). Si cambia dal selettore **Lingua** in alto a destra.
+- la **lingua del registro** è quella in cui rediggi i contenuti del registro. Si imposta nella sezione *Registro* della configurazione: puoi abilitarne una (Italiano o English) o entrambe, e indicare quale sia la **lingua principale**, usata per impostazione predefinita.
+
+La lingua principale è usata come riferimento predefinito per la compilazione e la validazione dei contenuti essenziali del registro.
+
+Abilitare entrambe le lingue del registro **non traduce automaticamente** i contenuti che inserisci: ti consente invece di compilare e gestire i campi in entrambe le lingue. La traduzione resta a cura di chi redige il registro.
+
+## Il DPO
+
+Se l'organizzazione ha nominato un **Responsabile della protezione dei dati (DPO)**, spunta la casella *È stato nominato un DPO*: compariranno i campi per indicarne nome o denominazione, email e PEC.
+
+Se il DPO non è stato nominato, lascia la casella deselezionata.
+
+## Salvare e continuare
+
+Compilati almeno i campi obbligatori, clicca **Salva e continua**. Verrai portato alla schermata del registro con la lista dei trattamenti.
+
+Se non hai ancora inserito trattamenti, vedrai lo stato iniziale, da cui potrai aggiungere il primo trattamento. Da qui in avanti, vedi **[Gestire i trattamenti](Gestire-i-trattamenti)**.
