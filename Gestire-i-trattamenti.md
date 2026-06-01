@@ -21,6 +21,18 @@ Il catalogo dei trattamenti è in continua evoluzione: i template disponibili sa
 
 I modelli sono redatti con cura ma vanno **adattati alla realtà concreta** e verificati: non costituiscono consulenza legale.
 
+## I modelli per newsletter, marketing e profilazione
+
+I modelli relativi a newsletter e marketing sono organizzati in modo da distinguere con chiarezza attività che rispondono a regimi giuridici diversi, anziché trattarle come un blocco unico. Sono disponibili tre modelli distinti:
+
+- **Newsletter / comunicazioni email** — invio di comunicazioni informative che l'interessato ha richiesto con l'iscrizione. Base giuridica: consenso ex art. 6(1)(a) GDPR. Non comprende marketing promozionale autonomo né profilazione o tracciamento.
+- **Marketing via email e soft opt-in** — comunicazioni promozionali, in due scenari alternativi: consenso per prospect e non clienti; soft opt-in ex art. 130, comma 4, del Codice privacy per i clienti acquisiti, limitatamente a prodotti o servizi analoghi.
+- **Profilazione marketing e tracciamento email** — profilazione e tracciamento delle interazioni (aperture, click, pixel). Oltre alla base giuridica del trattamento ex GDPR, rileva un'autonoma condizione di liceità per l'archiviazione o l'accesso a informazioni nel terminale, ai sensi dell'art. 122 del Codice privacy.
+
+Il consenso non è un trattamento a sé: resta una base giuridica e una condizione di liceità da documentare all'interno del modello pertinente. Scegli il modello in funzione dell'attività che svolgi; se ne svolgi più di una, inserisci più trattamenti distinti.
+
+Come per ogni voce del catalogo, questi modelli sono punti di partenza: una volta aggiunti, puoi personalizzarli liberamente per adattarli alla tua realtà. I trattamenti che crei e personalizzi restano nel browser o sul dispositivo da cui operi e non vengono inviati ad alcun server, nemmeno a quello di ropa30.
+
 ## Compilare un trattamento
 
 L'editor di un trattamento è organizzato in dodici sezioni, corrispondenti alle informazioni richieste dall'art. 30 GDPR e alle disposizioni collegate:

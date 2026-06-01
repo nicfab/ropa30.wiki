@@ -21,6 +21,18 @@ The template catalogue is continuously evolving: the available templates will be
 
 The templates are drafted with care but must be **adapted to your context** and verified: they do not constitute legal advice.
 
+## The newsletter, marketing and profiling templates
+
+The newsletter and marketing templates are organised so as to clearly distinguish activities that follow different legal regimes, rather than treating them as a single block. Three distinct templates are available:
+
+- **Newsletter / email communications** — sending of informational communications that the data subject has requested by subscribing. Legal basis: consent under Article 6(1)(a) GDPR. It does not include autonomous promotional marketing, profiling or tracking.
+- **Email marketing and soft opt-in** — promotional communications, under two alternative scenarios: consent for prospects and non-customers; soft opt-in under Article 13(2) of Directive 2002/58/EC for existing customers, limited to similar goods or services.
+- **Marketing profiling and email tracking** — profiling and tracking of interactions (opens, clicks, pixels). In addition to the legal basis for processing under the GDPR, a separate lawfulness condition applies to storing or accessing information on the user's terminal equipment under Article 5(3) of Directive 2002/58/EC.
+
+Consent is not a processing activity in itself: it remains a legal basis and a lawfulness condition to be documented within the relevant template. Choose the template according to the activity you carry out; if you carry out more than one, add separate processing activities.
+
+As with every catalogue entry, these templates are starting points: once added, you can freely customise them to fit your context. The activities you create and customise remain in the browser or on the device you use and are not sent to any server, not even to a ropa30 server.
+
 ## Completing an activity
 
 The editor of an activity is organised into twelve sections, corresponding to the information required by Article 30 GDPR and the related provisions:
