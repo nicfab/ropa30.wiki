@@ -1,0 +1,53 @@
+*[Italiano](Citare-ROPA30) · English*
+
+# Citing ROPA30
+
+## How to cite ROPA30
+
+To cite ROPA30 in general (all versions), use the Zenodo **concept DOI**, which always resolves to the latest release:
+
+**DOI:** [10.5281/zenodo.21720639](https://doi.org/10.5281/zenodo.21720639)
+
+Example (APA style):
+
+> Fabiano, N. (2026). *ROPA30* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21720639
+
+BibTeX:
+
+```bibtex
+@software{fabiano_ropa30,
+  author    = {Fabiano, Nicola},
+  title     = {ROPA30},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.21720639},
+  url       = {https://doi.org/10.5281/zenodo.21720639}
+}
+```
+
+The repository also contains a [`CITATION.cff`](https://codeberg.org/nicfab/ropa30/src/branch/main/CITATION.cff) file with citation metadata.
+
+To cite a **specific version**, use that version's DOI from the table below.
+
+## Archived versions
+
+| Version | Date | DOI (Zenodo) | SWHID (Software Heritage) | Commit |
+|---|---|---|---|---|
+| v1.1.0 | 2026-11-24 | [10.5281/zenodo.24503773](https://doi.org/10.5281/zenodo.24503773) | [`swh:1:dir:400126305c3d263b2d79a6f52868d6082c99dd40`](https://archive.softwareheritage.org/swh:1:dir:400126305c3d263b2d79a6f52868d6082c99dd40;origin=https://codeberg.org/nicfab/ropa30.git;visit=swh:1:snp:0afe0cd51fe9bd9af3158bc58fbaa10a8810863b;anchor=swh:1:rev:79def8bd1062f913d50df77914ea86709a2265d5) | `79def8b` |
+| v1.0.0 | 2026-07-31 | [10.5281/zenodo.21720640](https://doi.org/10.5281/zenodo.21720640) | [`swh:1:dir:14cc4764aa39167e52a3ce0abbc9017e48647a6b`](https://archive.softwareheritage.org/swh:1:dir:14cc4764aa39167e52a3ce0abbc9017e48647a6b;origin=https://codeberg.org/nicfab/ropa30.git;visit=swh:1:snp:0afe0cd51fe9bd9af3158bc58fbaa10a8810863b;anchor=swh:1:rev:4c5ea6808708e3c24c01aea1382eef992c06bbfc) | `4c5ea68` |
+
+The **DOI** identifies the release package deposited on Zenodo. The **SWHID** (SoftWare Hash IDentifier, ISO/IEC 18670 standard) identifies the source code: it is computed from the content of the files themselves, so anyone can verify it.
+
+The source code, with its full history, is preserved in the [Software Heritage archive](https://archive.softwareheritage.org/browse/origin/?origin_url=https://codeberg.org/nicfab/ropa30.git).
+
+## Verifying the integrity of the code
+
+Anyone can verify that the code of a version matches the archived code exactly, without having to trust any platform:
+
+```bash
+git clone https://codeberg.org/nicfab/ropa30.git
+cd ropa30
+git rev-parse 'v1.0.0^{tree}'
+```
+
+The result must match the final part of the version's SWHID in the table (for v1.0.0: `14cc4764aa39167e52a3ce0abbc9017e48647a6b`). If it matches, the code is identical, byte for byte, to the code archived in Software Heritage. For another version, replace `v1.0.0` with the corresponding tag.

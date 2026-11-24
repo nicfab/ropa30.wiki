@@ -6,6 +6,7 @@
 - [Gestire i trattamenti](Gestire-i-trattamenti)
 - [Backup e ripristino](Backup-e-ripristino)
 - [Esportare il registro](Esportare-il-registro)
+- [Citare ROPA30](Citare-ROPA30)
 - [Domande frequenti](FAQ)
 
 ### Guide — English
@@ -16,6 +17,7 @@
 - [Managing processing activities](Managing-processing-activities)
 - [Backup and restore](Backup-and-restore)
 - [Exporting the register](Exporting-the-register)
+- [Citing ROPA30](Citing-ROPA30)
 - [FAQ](FAQ-en)
 
 ---
