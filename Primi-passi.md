@@ -26,6 +26,7 @@ Scegliendo _Inizia da zero_ compili la schermata **Configura il registro**, che 
 - **Contatti**: email, PEC, sito web.
 - **Rappresentante nell'Unione (art. 27)**: vedi sezione dedicata più sotto.
 - **Responsabile della protezione dei dati (DPO)**: vedi sezione dedicata più sotto.
+- **Obbligo di tenuta del registro (art. 30, par. 5)**: vedi sezione dedicata più sotto.
 - **Registro**: lingue del registro e lingua principale.
 
 I **campi obbligatori** per salvare sono cinque:
@@ -63,9 +64,17 @@ Se indicati, i dati del rappresentante compaiono nell'intestazione del registro 
 
 Se l'organizzazione ha designato un **Responsabile della protezione dei dati (DPO)**, spunta la casella _È stato designato un DPO_: compariranno i campi per indicarne nome o denominazione, email e PEC. La guida della sezione indica quando la designazione è obbligatoria (art. 37 GDPR).
 
+Se l'hai designato, indica anche la base della designazione: art. 37, par. 1, lett. a), b) o c), oppure designazione facoltativa.
+
 Se il DPO non è stato designato, lascia la casella deselezionata.
 
 Se indicato, i dati del DPO compaiono nell'intestazione del registro esportato (vedi **[Esportare il registro](Esportare-il-registro)**).
+
+## L'obbligo di tenuta del registro
+
+In questa sezione indica il numero di persone impiegate dall'organizzazione (persone, non unità lavorative annue; nel dubbio scegli la fascia superiore) e la sua natura, privata o pubblica. Servono a ropa30 per indicare, per ciascun trattamento, se la registrazione è obbligatoria (art. 30, par. 5). La sezione indica anche quale testo dell'art. 30, par. 5, si applica.
+
+Non sono campi obbligatori: se non li compili, ropa30 considera la registrazione obbligatoria in via prudenziale.
 
 ## Salvare e continuare
 

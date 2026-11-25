@@ -35,7 +35,7 @@ Come per ogni voce del catalogo, questi modelli sono punti di partenza: una volt
 
 ## Compilare un trattamento
 
-L'editor di un trattamento è organizzato in dodici sezioni, corrispondenti alle informazioni richieste dall'art. 30 GDPR e alle disposizioni collegate:
+L'editor di un trattamento è organizzato in tredici sezioni, corrispondenti alle informazioni richieste dall'art. 30 GDPR e alle disposizioni collegate:
 
 1. **Identificazione** — denominazione, descrizione, tipo di registro, data di inizio, unità organizzative, codice interno e, nel registro del titolare, gli eventuali contitolari oppure, nel registro del responsabile, i titolari per conto dei quali si agisce.
 2. **Finalità** — le finalità del trattamento (art. 30, par. 1, lett. b).
@@ -49,6 +49,7 @@ L'editor di un trattamento è organizzato in dodici sezioni, corrispondenti alle
 10. **Misure di sicurezza** — misure tecniche e organizzative (art. 30, par. 1, lett. g).
 11. **Processi automatizzati e profilazione** — presenza di processi decisionali automatizzati o profilazione (art. 22).
 12. **Valutazione d'impatto e note** — eventuale valutazione d'impatto (DPIA, art. 35) e note libere.
+13. **Obbligo di registrazione (art. 30, par. 5)** — le domande che servono a stabilire se il trattamento va registrato e l'esito della valutazione, che si aggiorna mentre compili (vedi sotto).
 
 Molti campi sono ripetibili (pulsanti *Aggiungi voce* / *Aggiungi elemento*) e, se hai abilitato entrambe le lingue del registro, vanno compilati in ciascuna lingua: ropa30 non traduce automaticamente i contenuti.
 
@@ -58,7 +59,19 @@ Usa **Espandi tutto** / **Comprimi tutto** e la barra delle sezioni per navigare
 
 ## Modificare un trattamento
 
-Apri un trattamento dal registro e clicca **Modifica**: rientri nell'editor con le dodici sezioni. Apporta le modifiche e clicca **Salva**, oppure **Annulla** per uscire senza salvare.
+Apri un trattamento dal registro e clicca **Modifica**: rientri nell'editor con le tredici sezioni. Apporta le modifiche e clicca **Salva**, oppure **Annulla** per uscire senza salvare.
+
+## Obbligo di registrazione (art. 30, par. 5)
+
+Per ciascun trattamento ropa30 indica se la registrazione è obbligatoria, in base ai dati della scheda dell'organizzazione e alle risposte della sezione 13. Gli esiti possibili sono tre:
+
+- **Registrazione obbligatoria** — il trattamento rientra in uno dei casi in cui la deroga dell'art. 30, par. 5, non si applica; l'esito ne indica i motivi;
+- **Obbligatoria (in via prudenziale)** — la valutazione non è completa: finché non lo è, il trattamento va considerato obbligatorio;
+- **Registrazione volontaria (accountability)** — la registrazione non è richiesta dall'art. 30, ma resta utile per dimostrare la conformità (art. 5, par. 2, e art. 24).
+
+L'esito compare nell'elenco dei trattamenti, che può essere filtrato per obbligo di registrazione, nella vista del trattamento e nel registro esportato. È indicativo e non sostituisce la valutazione del titolare o del responsabile.
+
+Le domande della sezione 13 dipendono dal testo dell'art. 30, par. 5, in vigore. Con l'entrata in vigore del Regolamento «Omnibus IV», ropa30 applicherà il nuovo testo: le risposte già date restano salvate.
 
 ## Eliminare un trattamento
 

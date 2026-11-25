@@ -35,7 +35,7 @@ As with every catalogue entry, these templates are starting points: once added, 
 
 ## Completing an activity
 
-The editor of an activity is organised into twelve sections, corresponding to the information required by Article 30 GDPR and the related provisions:
+The editor of an activity is organised into thirteen sections, corresponding to the information required by Article 30 GDPR and the related provisions:
 
 1. **Identification** — name, description, register type, start date, organisational units, internal code and, in the controller register, any joint controllers or, in the processor register, the controllers on whose behalf the processor acts.
 2. **Purposes** — the purposes of the processing (Article 30(1)(b)).
@@ -49,6 +49,7 @@ The editor of an activity is organised into twelve sections, corresponding to th
 10. **Security measures** — technical and organisational measures (Article 30(1)(g)).
 11. **Automated processing and profiling** — presence of automated decision-making or profiling (Article 22).
 12. **Impact assessment and notes** — any data protection impact assessment (DPIA, Article 35) and free notes.
+13. **Obligation to record (Article 30(5))** — the questions used to establish whether the activity must be recorded and the result of the assessment, updated while you fill in (see below).
 
 Many fields are repeatable (*Add item* / *Add entry* buttons) and, if you have enabled both register languages, must be completed in each language: ropa30 does not automatically translate the content.
 
@@ -58,7 +59,19 @@ Use **Expand all** / **Collapse all** and the section navigation to navigate qui
 
 ## Editing an activity
 
-Open an activity from the register and click **Edit**: you return to the editor with the twelve sections. Make your changes and click **Save**, or **Cancel** to exit without saving.
+Open an activity from the register and click **Edit**: you return to the editor with the thirteen sections. Make your changes and click **Save**, or **Cancel** to exit without saving.
+
+## Obligation to record (Article 30(5))
+
+For each processing activity, ropa30 indicates whether recording is mandatory, based on the details of the organisation sheet and on the answers in section 13. There are three possible results:
+
+- **Recording mandatory** — the processing falls within one of the cases in which the derogation of Article 30(5) does not apply; the result states the reasons;
+- **Mandatory (as a precaution)** — the assessment is not complete: until it is, the processing should be treated as mandatory;
+- **Recording voluntary (accountability)** — recording is not required by Article 30, but remains useful to demonstrate compliance (Article 5(2) and Article 24).
+
+The result appears in the list of processing activities, which can be filtered by obligation to record, in the view of the activity and in the exported register. It is indicative and does not replace the assessment of the controller or processor.
+
+The questions of section 13 depend on the text of Article 30(5) in force. When the Omnibus IV Regulation enters into force, ropa30 will apply the new text: the answers already given are kept.
 
 ## Deleting an activity
 

@@ -60,6 +60,10 @@ Per gestire più organizzazioni distinte, la soluzione più semplice è usare **
 
 Ricorda che il ripristino **sostituisce** tutti i dati presenti nell'app: prima di passare da un'organizzazione all'altra, crea il backup dello stato corrente.
 
+## Devo tenere il registro se l'organizzazione è piccola?
+
+Dipende dai trattamenti. L'art. 30, par. 5, esonera dal registro le organizzazioni più piccole, ma non per tutti i trattamenti: vedi **[Introduzione](Introduzione)**. Per ciascun trattamento ropa30 indica se la registrazione è obbligatoria (vedi **[Gestire i trattamenti](Gestire-i-trattamenti)**).
+
 ## ropa30 mi rende conforme al GDPR?
 
 No. ropa30 è uno **strumento di supporto** alla redazione e alla gestione del registro delle attività di trattamento. La conformità al GDPR dipende dalla correttezza delle informazioni inserite, dalle valutazioni giuridiche del titolare o del responsabile, dalle misure organizzative e tecniche adottate e dall'effettiva gestione dei trattamenti.

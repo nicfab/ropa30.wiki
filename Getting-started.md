@@ -26,6 +26,7 @@ By choosing *Start from scratch* you fill in the **Set up your register** screen
 - **Contacts**: email, certified email (PEC), website.
 - **Representative in the Union (Art. 27)**: see the dedicated section below.
 - **Data Protection Officer (DPO)**: see the dedicated section below.
+- **Obligation to keep the record (Art. 30(5))**: see the dedicated section below.
 - **Register**: register languages and primary language.
 
 The **mandatory fields** to save are five:
@@ -63,9 +64,17 @@ If provided, the representative's details appear in the heading of the exported 
 
 If the organisation has designated a **Data Protection Officer (DPO)**, tick the *A DPO has been designated* box: the fields to enter the DPO's name, email and certified email (PEC) will appear. The help for the section explains when designation is mandatory (Article 37 GDPR).
 
+If you have designated one, also state the basis for the designation: Article 37(1)(a), (b) or (c), or voluntary designation.
+
 If no DPO has been designated, leave the box unticked.
 
 If provided, the DPO's data appears in the heading of the exported register (see **[Exporting the register](Exporting-the-register)**).
+
+## The obligation to keep the record
+
+In this section, state the number of persons employed by the organisation (persons, not annual work units; if in doubt, choose the higher band) and its nature, private or public. ropa30 uses them to indicate, for each processing activity, whether recording is mandatory (Article 30(5)). The section also states which text of Article 30(5) applies.
+
+These fields are not mandatory: if you leave them empty, ropa30 treats recording as mandatory as a precaution.
 
 ## Save and continue
 

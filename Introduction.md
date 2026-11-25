@@ -15,7 +15,11 @@ The obligation concerns both the **data controller** and the **data processor**,
 - the **controller** describes the processing it carries out under its own responsibility (Article 30(1));
 - the **processor** describes the categories of processing carried out **on behalf** of controllers (Article 30(2)).
 
-Article 30(5) provides for a derogation for organisations with **fewer than 250 employees**, but the derogation does not apply where the processing may pose a risk to the rights and freedoms of data subjects, is not occasional, or concerns special categories of data or data relating to criminal convictions and offences.
+Article 30(5) provides for a derogation for enterprises and organisations employing **fewer than 250 persons**: they must nevertheless record the processing that is likely to result in a risk to the rights and freedoms of data subjects, is not occasional, or concerns special categories of data or data relating to criminal convictions and offences.
+
+The Omnibus IV Regulation (procedure 2025/0130(COD)), not yet published in the Official Journal of the European Union, extends the derogation to enterprises and organisations employing **fewer than 1000 persons**. From its entry into force, they will have to record only the processing likely to result in a high risk within the meaning of Article 35 and, in any event, the processing constituting a core activity for which the designation of a DPO is mandatory (Article 37(1)(b) or (c)). Public authorities and bodies do not benefit from the derogation.
+
+ropa30 indicates, for each processing activity, whether recording is mandatory under the text in force (see **[Managing processing activities](Managing-processing-activities)**). The result is indicative and does not replace the assessment of the controller or processor.
 
 For this reason, in practice, many organisations are still required to maintain the register, or choose to keep it as an accountability safeguard.
 

@@ -16,6 +16,8 @@ Then open the **Actions** menu, choose **Export register** and select the format
 
 To obtain both registers, run the export twice, once for each register.
 
+If a filter by organisational unit or by obligation to record is active in the list, the export includes only the filtered activities and the document is headed as an extract, stating the filter applied.
+
 ## The formats: PDF, XLSX, ODS
 
 ropa30 offers three formats, with different uses:
@@ -30,7 +32,7 @@ The XLSX and ODS formats are useful when the data needs to be reworked in a spre
 
 The document header shows the identifying details of the organisation that keeps the register (name, legal form, tax code, VAT number, address and contacts) and, if provided, the details of the **representative in the Union** (Article 27) and of the **Data Protection Officer (DPO)**, as well as the generation date.
 
-The processing activities included in the register are then listed, each with all the completed sections (identification, purposes, legal bases, categories of data subjects and of data, recipients, transfers, retention, security measures, automated processing, impact assessment and notes). The header indicates whether it is the controller register (Article 30(1)) or the processor register (Article 30(2)); for the processor, the field *Controllers on whose behalf the processor acts* is also reported.
+The processing activities included in the register are then listed, each with all the completed sections (identification, purposes, legal bases, categories of data subjects and of data, recipients, transfers, retention, security measures, automated processing, impact assessment and notes, obligation to record). The header indicates whether it is the controller register (Article 30(1)) or the processor register (Article 30(2)); for the processor, the field *Controllers on whose behalf the processor acts* is also reported.
 
 ## Language of the export
 

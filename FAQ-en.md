@@ -60,6 +60,10 @@ To manage several distinct organisations, the simplest solution is to use **sepa
 
 Remember that the restore **replaces** all the data present in the app: before switching from one organisation to another, create a backup of the current state.
 
+## Do I have to keep the register if the organisation is small?
+
+It depends on the processing. Article 30(5) exempts smaller organisations from the register, but not for all processing activities: see **[Introduction](Introduction)**. For each processing activity, ropa30 indicates whether recording is mandatory (see **[Managing processing activities](Managing-processing-activities)**).
+
 ## Does ropa30 make me GDPR compliant?
 
 No. ropa30 is a **support tool** for drafting and managing the records of processing activities. GDPR compliance depends on the accuracy of the information entered, on the legal assessments of the controller or processor, on the organisational and technical measures adopted and on the actual management of the processing activities.

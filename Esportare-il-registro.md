@@ -16,6 +16,8 @@ Apri quindi il menu **Azioni**, scegli **Esporta registro** e seleziona il forma
 
 Per ottenere entrambi i registri, esegui l'export due volte, una per ciascun registro.
 
+Se nell'elenco è attivo un filtro per unità organizzativa o per obbligo di registrazione, l'export comprende solo i trattamenti filtrati e il documento è intestato come estratto, con l'indicazione del filtro applicato.
+
 ## I formati: PDF, XLSX, ODS
 
 ropa30 propone tre formati, con usi diversi:
@@ -30,7 +32,7 @@ I formati XLSX e ODS sono utili quando occorre rielaborare i dati in un foglio d
 
 Il documento riporta in **intestazione** i dati identificativi dell'organizzazione che tiene il registro (denominazione, forma giuridica, codice fiscale, partita IVA, indirizzo e contatti) e, se indicati, i dati del **rappresentante nell'Unione** (art. 27) e del **Responsabile della protezione dei dati (DPO)**, oltre alla data di generazione.
 
-Seguono i **trattamenti** del registro, ciascuno con tutte le sezioni compilate (identificazione, finalità, basi giuridiche, categorie di interessati e di dati, destinatari, trasferimenti, conservazione, misure di sicurezza, processi automatizzati, valutazione d'impatto e note). L'intestazione indica se si tratta del registro del titolare (art. 30, par. 1) o del responsabile (art. 30, par. 2); per il responsabile è riportato anche il campo *Titolari per conto dei quali si agisce*.
+Seguono i **trattamenti** del registro, ciascuno con tutte le sezioni compilate (identificazione, finalità, basi giuridiche, categorie di interessati e di dati, destinatari, trasferimenti, conservazione, misure di sicurezza, processi automatizzati, valutazione d'impatto e note, obbligo di registrazione). L'intestazione indica se si tratta del registro del titolare (art. 30, par. 1) o del responsabile (art. 30, par. 2); per il responsabile è riportato anche il campo *Titolari per conto dei quali si agisce*.
 
 ## Lingua dell'export
 
