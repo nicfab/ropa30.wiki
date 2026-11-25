@@ -4,7 +4,7 @@
 
 ## A cosa serve il backup
 
-Poiché ropa30 conserva i dati nel browser del dispositivo, il **backup** è lo strumento con cui metti al sicuro il tuo registro. Un backup è un file in formato **JSON** che contiene l'intero contenuto dell'applicazione: dati del titolare, eventuale DPO, impostazioni del registro e tutti i trattamenti di entrambi i registri.
+Poiché ropa30 conserva i dati nel browser del dispositivo, il **backup** è lo strumento con cui metti al sicuro il tuo registro. Un backup è un file in formato **JSON** che contiene l'intero contenuto dell'applicazione: dati del titolare, eventuali rappresentante nell'Unione e DPO, impostazioni del registro e tutti i trattamenti di entrambi i registri.
 
 Il backup serve a conservare il lavoro, a spostarlo su un altro dispositivo o browser e a ripristinarlo in caso di perdita dei dati locali.
 

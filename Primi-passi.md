@@ -24,17 +24,21 @@ Scegliendo _Inizia da zero_ compili la schermata **Configura il registro**, che 
 - **Titolare del trattamento**: denominazione, forma giuridica, codice fiscale, partita IVA, telefono.
 - **Indirizzo**: via, civico, CAP, città, provincia, paese.
 - **Contatti**: email, PEC, sito web.
+- **Rappresentante nell'Unione (art. 27)**: vedi sezione dedicata più sotto.
 - **Responsabile della protezione dei dati (DPO)**: vedi sezione dedicata più sotto.
 - **Registro**: lingue del registro e lingua principale.
 
-I **campi obbligatori** per salvare sono soltanto quattro:
+I **campi obbligatori** per salvare sono cinque:
 
 - la **denominazione** del titolare;
 - la **città**;
 - il **Paese**;
+- l'**email**;
 - almeno una **lingua del registro**.
 
 Tutti gli altri campi sono utili per completare l'intestazione, ma non sono necessari per salvare: puoi compilarli subito o in un secondo momento.
+
+Accanto al titolo di ogni sezione trovi il pulsante ⓘ (**Guida**): mostra una breve spiegazione in linguaggio chiaro, con i riferimenti al GDPR, di che cosa indicare in quella sezione.
 
 ## Lingua dell'interfaccia e lingua del registro
 
@@ -47,11 +51,19 @@ La lingua principale è usata come riferimento predefinito per la compilazione e
 
 Abilitare entrambe le lingue del registro **non traduce automaticamente** i contenuti che inserisci: ti consente invece di compilare e gestire i campi in entrambe le lingue. La traduzione resta a cura di chi redige il registro.
 
+## Il rappresentante nell'Unione
+
+Se l'organizzazione non è stabilita nell'Unione europea ma vi offre beni o servizi, oppure monitora il comportamento di persone che si trovano nell'Unione, deve di norma designare per iscritto un **rappresentante nell'Unione** (art. 27 GDPR). In tal caso spunta la casella _È stato designato un rappresentante nell'Unione_: compariranno i campi per indicarne nome o denominazione e dati di contatto.
+
+Se l'organizzazione è stabilita nell'Unione, lascia la casella deselezionata.
+
+Se indicati, i dati del rappresentante compaiono nell'intestazione del registro esportato.
+
 ## Il DPO
 
-Se l'organizzazione ha nominato un **Responsabile della protezione dei dati (DPO)**, spunta la casella _È stato nominato un DPO_: compariranno i campi per indicarne nome o denominazione, email e PEC.
+Se l'organizzazione ha designato un **Responsabile della protezione dei dati (DPO)**, spunta la casella _È stato designato un DPO_: compariranno i campi per indicarne nome o denominazione, email e PEC. La guida della sezione indica quando la designazione è obbligatoria (art. 37 GDPR).
 
-Se il DPO non è stato nominato, lascia la casella deselezionata.
+Se il DPO non è stato designato, lascia la casella deselezionata.
 
 Se indicato, i dati del DPO compaiono nell'intestazione del registro esportato (vedi **[Esportare il registro](Esportare-il-registro)**).
 

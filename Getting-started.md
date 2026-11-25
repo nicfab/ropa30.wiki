@@ -24,17 +24,21 @@ By choosing *Start from scratch* you fill in the **Set up your register** screen
 - **Data controller**: name, legal form, tax code, VAT number, telephone.
 - **Address**: street, number, postal code, city, province, country.
 - **Contacts**: email, certified email (PEC), website.
+- **Representative in the Union (Art. 27)**: see the dedicated section below.
 - **Data Protection Officer (DPO)**: see the dedicated section below.
 - **Register**: register languages and primary language.
 
-The **mandatory fields** to save are only four:
+The **mandatory fields** to save are five:
 
 - the controller's **name**;
 - the **city**;
 - the **country**;
+- the **email** address;
 - at least one **register language**.
 
 All other fields are useful to complete the heading, but are not required to save: you can fill them in now or later.
+
+Next to the title of each section you will find the ⓘ button (**Help**): it shows a short plain-language explanation, with references to the GDPR, of what to enter in that section.
 
 ## Interface language and register language
 
@@ -47,11 +51,19 @@ The primary language is used as the default reference for completing and validat
 
 Enabling both register languages **does not automatically translate** the content you enter: it allows you to complete and manage the fields in each language. Translation remains the responsibility of whoever drafts the register.
 
+## The representative in the Union
+
+If the organisation is not established in the European Union but offers goods or services there, or monitors the behaviour of persons in the Union, it must as a rule designate a **representative in the Union** in writing (Article 27 GDPR). In that case, tick the *A representative in the Union has been designated* box: the fields to enter the representative's name and contact details will appear.
+
+If the organisation is established in the Union, leave the box unticked.
+
+If provided, the representative's details appear in the heading of the exported register.
+
 ## The DPO
 
-If the organisation has appointed a **Data Protection Officer (DPO)**, tick the *A DPO has been appointed* box: the fields to enter the DPO's name or designation, email and certified email (PEC) will appear.
+If the organisation has designated a **Data Protection Officer (DPO)**, tick the *A DPO has been designated* box: the fields to enter the DPO's name, email and certified email (PEC) will appear. The help for the section explains when designation is mandatory (Article 37 GDPR).
 
-If no DPO has been appointed, leave the box unticked.
+If no DPO has been designated, leave the box unticked.
 
 If provided, the DPO's data appears in the heading of the exported register (see **[Exporting the register](Exporting-the-register)**).
 

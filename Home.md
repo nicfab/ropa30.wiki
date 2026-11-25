@@ -24,6 +24,7 @@ Applicazione: **[ropa30.eu](https://ropa30.eu)**
 - **[Backup e ripristino](Backup-e-ripristino)** — Salvare e ripristinare i dati in formato JSON
 - **[Esportare il registro](Esportare-il-registro)** — Generare il registro in PDF, XLSX e ODS
 - **[Domande frequenti](FAQ)** — Sicurezza dei dati e domande comuni
+- **[Accessibilità](Accessibilita)** — Standard di riferimento, verifiche e segnalazioni
 
 ---
 

@@ -7,6 +7,7 @@
 - [Backup e ripristino](Backup-e-ripristino)
 - [Esportare il registro](Esportare-il-registro)
 - [Citare ROPA30](Citare-ROPA30)
+- [Accessibilità](Accessibilita)
 - [Domande frequenti](FAQ)
 
 ### Guide — English
@@ -18,6 +19,7 @@
 - [Backup and restore](Backup-and-restore)
 - [Exporting the register](Exporting-the-register)
 - [Citing ROPA30](Citing-ROPA30)
+- [Accessibility](Accessibility)
 - [FAQ](FAQ-en)
 
 ---

@@ -28,7 +28,7 @@ The XLSX and ODS formats are useful when the data needs to be reworked in a spre
 
 ## What the export contains
 
-The document header shows the identifying details of the organisation that keeps the register (name, legal form, tax code, VAT number, address and contacts) and, if provided, the details of the **Data Protection Officer (DPO)**, as well as the generation date.
+The document header shows the identifying details of the organisation that keeps the register (name, legal form, tax code, VAT number, address and contacts) and, if provided, the details of the **representative in the Union** (Article 27) and of the **Data Protection Officer (DPO)**, as well as the generation date.
 
 The processing activities included in the register are then listed, each with all the completed sections (identification, purposes, legal bases, categories of data subjects and of data, recipients, transfers, retention, security measures, automated processing, impact assessment and notes). The header indicates whether it is the controller register (Article 30(1)) or the processor register (Article 30(2)); for the processor, the field *Controllers on whose behalf the firm acts* is also reported.
 

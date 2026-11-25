@@ -7,17 +7,17 @@
 ropa30 manages two distinct registers, selectable with the **Controller register** and **Processor register** buttons:
 
 - the **controller register** collects the processing activities carried out by the organisation under its own responsibility (Article 30(1));
-- the **processor register** collects the categories of processing carried out **on behalf** of other controllers (Article 30(2)). In this register the additional field *Controllers on whose behalf the firm acts* is available (Article 30(2)(a)); it identifies the controllers on whose behalf the organisation acts as processor.
+- the **processor register** collects the categories of processing carried out **on behalf** of other controllers (Article 30(2)). In this register the additional field *Controllers on whose behalf the processor acts* is available (Article 30(2)(a)); it identifies the controllers on whose behalf the organisation acts as processor.
+
+In the controller register, each activity has instead the field *Joint controllers* (Article 26; Article 30(1)(a)).
 
 Each processing activity belongs to the register active at the time of its creation. Switch between registers using the relevant buttons before adding or viewing activities.
 
 ## Adding an activity from the catalogue
 
-From the desired register, click **Add activity**: the template catalogue opens. You can search by name or filter by sector.
+From the desired register, click **Add activity**: the template catalogue opens. You can search by name or filter by sector: the filter lists the sectors for which the catalogue contains specific templates, and choosing a sector shows the general-purpose templates together with those of that sector.
 
 The templates cover recurring areas (marketing, human resources, security, customers, suppliers, administration, legal and others) and provide an already structured starting point. Once you have chosen the template, click **Add**: the activity is added to the active register and you can customise it.
-
-The template catalogue is continuously evolving: the available templates will be progressively expanded with new sectors and new processing profiles.
 
 The templates are drafted with care but must be **adapted to your context** and verified: they do not constitute legal advice.
 
@@ -37,7 +37,7 @@ As with every catalogue entry, these templates are starting points: once added, 
 
 The editor of an activity is organised into twelve sections, corresponding to the information required by Article 30 GDPR and the related provisions:
 
-1. **Identification** — name, description, register type, start date, organisational units, internal code (and, for the processor, the controllers on whose behalf the firm acts).
+1. **Identification** — name, description, register type, start date, organisational units, internal code and, in the controller register, any joint controllers or, in the processor register, the controllers on whose behalf the processor acts.
 2. **Purposes** — the purposes of the processing (Article 30(1)(b)).
 3. **Legal bases** — the legal basis under Article 6, with details; for legitimate interest a balancing test is provided; the conditions for special categories of data (Article 9) are included.
 4. **Criminal convictions and offences** — processing of data relating to criminal convictions and offences under Article 10.
@@ -51,6 +51,8 @@ The editor of an activity is organised into twelve sections, corresponding to th
 12. **Impact assessment and notes** — any data protection impact assessment (DPIA, Article 35) and free notes.
 
 Many fields are repeatable (*Add item* / *Add entry* buttons) and, if you have enabled both register languages, must be completed in each language: ropa30 does not automatically translate the content.
+
+Next to each field you will find the ⓘ button (**Help**): it opens a short plain-language explanation of what to enter, with references to the GDPR and, where useful, to Italian law. The explanations are general guidance and do not replace the assessment of the specific case.
 
 Use **Expand all** / **Collapse all** and the section navigation to navigate quickly. When finished, click **Save**.
 

@@ -4,7 +4,7 @@
 
 ## What the backup is for
 
-Since ropa30 keeps data in the browser on the device you use, the **backup** is the tool that lets you secure your register. A backup is a file in **JSON** format containing the entire content of the application: controller details, any DPO, register settings and all the processing activities of both registers.
+Since ropa30 keeps data in the browser on the device you use, the **backup** is the tool that lets you secure your register. A backup is a file in **JSON** format containing the entire content of the application: controller details, any representative in the Union and DPO, register settings and all the processing activities of both registers.
 
 The backup is used to preserve your work, to move it to another device or browser and to restore it in the event of loss of the local data.
 

@@ -24,6 +24,7 @@ Application: **[ropa30.eu](https://ropa30.eu)**
 - **[Backup and restore](Backup-and-restore)** — Saving and restoring data in JSON format
 - **[Exporting the register](Exporting-the-register)** — Generating the register in PDF, XLSX and ODS
 - **[FAQ](FAQ-en)** — Data security and common questions
+- **[Accessibility](Accessibility)** — Standard, checks and feedback
 
 ---
 

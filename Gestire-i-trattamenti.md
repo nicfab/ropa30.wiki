@@ -9,15 +9,15 @@ ropa30 gestisce due registri distinti, selezionabili con i pulsanti **Registro d
 - il **registro del titolare** raccoglie i trattamenti svolti dall'organizzazione sotto la propria responsabilità (art. 30, par. 1);
 - il **registro del responsabile** raccoglie le categorie di trattamenti svolte **per conto** di altri titolari (art. 30, par. 2). In questo registro è disponibile il campo aggiuntivo *Titolari per conto dei quali si agisce* (art. 30, par. 2, lett. a).
 
+Nel registro del titolare è invece disponibile, per ciascun trattamento, il campo *Contitolari* (art. 26; art. 30, par. 1, lett. a).
+
 Ogni trattamento appartiene al registro attivo al momento della sua creazione. Passa da un registro all'altro con gli appositi pulsanti prima di aggiungere o consultare i trattamenti.
 
 ## Aggiungere un trattamento dal catalogo
 
-Dal registro desiderato, clicca **Aggiungi trattamento**: si apre il catalogo dei modelli (*template*). Puoi cercare per nome o filtrare per settore.
+Dal registro desiderato, clicca **Aggiungi trattamento**: si apre il catalogo dei modelli (*template*). Puoi cercare per nome o filtrare per settore: il filtro elenca i settori per cui il catalogo contiene modelli specifici, e scegliendo un settore vedi i modelli generali insieme a quelli di quel settore.
 
 I modelli coprono ambiti ricorrenti (marketing, risorse umane, sicurezza, clientela, fornitori, amministrazione, area legale e altri) e forniscono un punto di partenza già strutturato. Scelto il modello, clicca **Aggiungi**: il trattamento viene inserito nel registro attivo e potrai personalizzarlo.
-
-Il catalogo dei trattamenti è in continua evoluzione: i template disponibili saranno progressivamente ampliati con nuovi settori e nuovi profili di trattamento.
 
 I modelli sono redatti con cura ma vanno **adattati alla realtà concreta** e verificati: non costituiscono consulenza legale.
 
@@ -37,7 +37,7 @@ Come per ogni voce del catalogo, questi modelli sono punti di partenza: una volt
 
 L'editor di un trattamento è organizzato in dodici sezioni, corrispondenti alle informazioni richieste dall'art. 30 GDPR e alle disposizioni collegate:
 
-1. **Identificazione** — denominazione, descrizione, tipo di registro, data di inizio, unità organizzative, codice interno (e, per il responsabile, i titolari per conto dei quali si agisce).
+1. **Identificazione** — denominazione, descrizione, tipo di registro, data di inizio, unità organizzative, codice interno e, nel registro del titolare, gli eventuali contitolari oppure, nel registro del responsabile, i titolari per conto dei quali si agisce.
 2. **Finalità** — le finalità del trattamento (art. 30, par. 1, lett. b).
 3. **Basi giuridiche** — la base giuridica ex art. 6, con i dettagli; per il legittimo interesse è previsto il test di bilanciamento; sono incluse le condizioni per le categorie particolari di dati (art. 9).
 4. **Condanne penali e reati** — trattamento di dati ex art. 10.
@@ -51,6 +51,8 @@ L'editor di un trattamento è organizzato in dodici sezioni, corrispondenti alle
 12. **Valutazione d'impatto e note** — eventuale valutazione d'impatto (DPIA, art. 35) e note libere.
 
 Molti campi sono ripetibili (pulsanti *Aggiungi voce* / *Aggiungi elemento*) e, se hai abilitato entrambe le lingue del registro, vanno compilati in ciascuna lingua: ropa30 non traduce automaticamente i contenuti.
+
+Accanto a ogni campo trovi il pulsante ⓘ (**Guida**): apre una breve spiegazione in linguaggio chiaro di che cosa indicare, con i riferimenti al GDPR e, dove utile, alle norme italiane. Le spiegazioni sono indicazioni generali e non sostituiscono la valutazione del caso concreto.
 
 Usa **Espandi tutto** / **Comprimi tutto** e la barra delle sezioni per navigare rapidamente. Al termine, clicca **Salva**.
 
