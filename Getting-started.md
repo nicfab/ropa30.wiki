@@ -14,20 +14,20 @@ Since the data stays in the browser, remember from the outset that you will need
 
 On first opening, ropa30 offers two options:
 
-- **I already have a backup** — opens the selection of a JSON backup file and starts the restore process for a previously created register, with a confirmation request before import. Choose this option if you are resuming work already started or moving the register to another device.
-- **Start from scratch** — opens the setup screen to create a new register by entering the controller's details.
+- **I already have a backup** — opens the selection of a JSON backup file and starts the restore process for a previously created record, with a confirmation request before import. Choose this option if you are resuming work already started or moving the record to another device.
+- **Start from scratch** — opens the setup screen to create a new record by entering the controller's details.
 
 ## Setting up the controller
 
-By choosing *Start from scratch* you fill in the **Set up your register** screen, which contains the general data used to identify and configure the register under Article 30. The fields are grouped into sections:
+By choosing *Start from scratch* you fill in the **Set up your record** screen, which contains the general data used to identify and configure the record under Article 30. The fields are grouped into sections:
 
-- **Data controller**: name, legal form, tax code, VAT number, telephone.
+- **Controller**: name, legal form, tax code, VAT number, telephone.
 - **Address**: street, number, postal code, city, province, country.
 - **Contacts**: email, certified email (PEC), website.
 - **Representative in the Union (Art. 27)**: see the dedicated section below.
-- **Data Protection Officer (DPO)**: see the dedicated section below.
+- **Data protection officer (DPO)**: see the dedicated section below.
 - **Obligation to keep the record (Art. 30(5))**: see the dedicated section below.
-- **Register**: register languages and primary language.
+- **Record**: languages of the record and primary language.
 
 The **mandatory fields** to save are five:
 
@@ -35,22 +35,22 @@ The **mandatory fields** to save are five:
 - the **city**;
 - the **country**;
 - the **email** address;
-- at least one **register language**.
+- at least one **language of the record**.
 
 All other fields are useful to complete the heading, but are not required to save: you can fill them in now or later.
 
 Next to the title of each section you will find the ⓘ button (**Help**): it shows a short plain-language explanation, with references to the GDPR, of what to enter in that section.
 
-## Interface language and register language
+## Interface language and language of the record
 
 In ropa30 there are **two distinct notions of language**, not to be confused:
 
 - the **interface language** is the one in which you see the application (menus, buttons, labels). It is changed from the **Language** selector at the top right.
-- the **register language** is the one in which you draft the register content. It is set in the *Register* section of the setup: you can enable one (Italian or English) or both, and indicate which is the **primary language**, used by default.
+- the **language of the record** is the one in which you draft the content of the record. It is set in the *Record* section of the setup: you can enable one (Italian or English) or both, and indicate which is the **primary language**, used by default.
 
-The primary language is used as the default reference for completing and validating the essential content of the register.
+The primary language is used as the default reference for completing and validating the essential content of the record.
 
-Enabling both register languages **does not automatically translate** the content you enter: it allows you to complete and manage the fields in each language. Translation remains the responsibility of whoever drafts the register.
+Enabling both languages of the record **does not automatically translate** the content you enter: it allows you to complete and manage the fields in each language. Translation remains the responsibility of whoever drafts the record.
 
 ## The representative in the Union
 
@@ -58,17 +58,17 @@ If the organisation is not established in the European Union but offers goods or
 
 If the organisation is established in the Union, leave the box unticked.
 
-If provided, the representative's details appear in the heading of the exported register.
+If provided, the representative's details appear in the heading of the exported record.
 
 ## The DPO
 
-If the organisation has designated a **Data Protection Officer (DPO)**, tick the *A DPO has been designated* box: the fields to enter the DPO's name, email and certified email (PEC) will appear. The help for the section explains when designation is mandatory (Article 37 GDPR).
+If the organisation has designated a **data protection officer (DPO)**, tick the *A DPO has been designated* box: the fields to enter the DPO's name, email and certified email (PEC) will appear. The help for the section explains when designation is mandatory (Article 37 GDPR).
 
 If you have designated one, also state the basis for the designation: Article 37(1)(a), (b) or (c), or voluntary designation.
 
 If no DPO has been designated, leave the box unticked.
 
-If provided, the DPO's data appears in the heading of the exported register (see **[Exporting the register](Exporting-the-register)**).
+If provided, the DPO's data appears in the heading of the exported record (see **[Exporting the record](Exporting-the-register)**).
 
 ## The obligation to keep the record
 
@@ -78,6 +78,6 @@ These fields are not mandatory: if you leave them empty, ropa30 treats recording
 
 ## Save and continue
 
-Once you have filled in at least the mandatory fields, click **Save and continue**. You will be taken to the register screen with the list of processing activities.
+Once you have filled in at least the mandatory fields, click **Save and continue**. You will be taken to the record screen with the list of processing activities.
 
 If you have not yet entered any processing activities, you will see the initial state, from which you can add the first one. From here on, see **[Managing processing activities](Managing-processing-activities)**.

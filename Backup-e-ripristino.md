@@ -8,7 +8,7 @@ Poiché ropa30 conserva i dati nel browser del dispositivo, il **backup** è lo 
 
 Il backup serve a conservare il lavoro, a spostarlo su un altro dispositivo o browser e a ripristinarlo in caso di perdita dei dati locali.
 
-A differenza degli export (PDF, XLSX, ODS), che producono il registro in un formato leggibile, il backup JSON è pensato per essere **ricaricato in ropa30**.
+A differenza degli export (PDF, XLSX, ODS, Markdown), che producono il registro in un formato leggibile, il backup JSON è pensato per essere **ricaricato in ropa30**.
 
 ## Creare un backup (Backup completo)
 

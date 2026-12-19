@@ -4,11 +4,11 @@
 
 ## What the backup is for
 
-Since ropa30 keeps data in the browser on the device you use, the **backup** is the tool that lets you secure your register. A backup is a file in **JSON** format containing the entire content of the application: controller details, any representative in the Union and DPO, register settings and all the processing activities of both registers.
+Since ropa30 keeps data in the browser on the device you use, the **backup** is the tool that lets you secure your record. A backup is a file in **JSON** format containing the entire content of the application: controller details, any representative in the Union and DPO, settings of the record and all the processing activities of both records.
 
 The backup is used to preserve your work, to move it to another device or browser and to restore it in the event of loss of the local data.
 
-Unlike the exports (PDF, XLSX, ODS), which produce the register in a readable format, the JSON backup is designed to be **reloaded into ropa30**.
+Unlike the exports (PDF, XLSX, ODS, Markdown), which produce the record in a readable format, the JSON backup is designed to be **reloaded into ropa30**.
 
 ## Creating a backup (Full backup)
 
@@ -40,7 +40,7 @@ The backup file contains **personal data** and **is not encrypted**. Treat it as
 
 ## Good practices
 
-- **Make regular backups**, in particular after important changes to the register.
+- **Make regular backups**, in particular after important changes to the record.
 - **Keep multiple copies** in different places, to reduce the risk of loss.
-- **Periodically check** that a backup can be restored, only in a test context or on a separate browser/profile, to avoid overwriting the register in use.
+- **Periodically check** that a backup can be restored, only in a test context or on a separate browser/profile, to avoid overwriting the record in use.
 - Remember that storage persistence in the browser does not replace the backup: see also **[Getting started](Getting-started)**.

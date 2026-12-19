@@ -48,7 +48,7 @@ Abilitare entrambe le lingue **non traduce automaticamente** i contenuti: consen
 
 ## Qual è la differenza tra backup ed export?
 
-Il **backup JSON** serve a salvare e ripristinare i dati dentro ropa30. Gli **export** in PDF, XLSX e ODS servono invece a produrre un documento o un foglio consultabile all'esterno.
+Il **backup JSON** serve a salvare e ripristinare i dati dentro ropa30. Gli **export** in PDF, XLSX, ODS e Markdown servono invece a produrre un documento o un foglio consultabile all'esterno.
 
 Gli export non sostituiscono il backup: per ripristinare i dati nell'app occorre il backup JSON (vedi **[Backup e ripristino](Backup-e-ripristino)** ed **[Esportare il registro](Esportare-il-registro)**).
 

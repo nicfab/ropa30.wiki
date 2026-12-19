@@ -2,15 +2,15 @@
 
 # Introduction
 
-## What the records of processing activities are
+## What the record of processing activities is
 
-The **records of processing activities** are the document required by **Article 30 of Regulation (EU) 2016/679 (GDPR)** that systematically describes the processing of personal data carried out by an organisation.
+The **record of processing activities** is the document required by **Article 30 of Regulation (EU) 2016/679 (GDPR)** that systematically describes the processing of personal data carried out by an organisation.
 
-They are one of the central instruments of the **accountability** principle: they provide a structured overview of the processing operations and make it possible to document, including in the event of a supervisory authority request or inspection, how personal data is managed.
+It is one of the central instruments of the **accountability** principle: it provides a structured overview of the processing operations and make it possible to document, including in the event of a supervisory authority request or inspection, how personal data is managed.
 
-## Who must keep them
+## Who must keep it
 
-The obligation concerns both the **data controller** and the **data processor**, with different content:
+The obligation concerns both the **controller** and the **processor**, with different content:
 
 - the **controller** describes the processing it carries out under its own responsibility (Article 30(1));
 - the **processor** describes the categories of processing carried out **on behalf** of controllers (Article 30(2)).
@@ -21,15 +21,15 @@ The Omnibus IV Regulation (procedure 2025/0130(COD)), not yet published in the O
 
 ropa30 indicates, for each processing activity, whether recording is mandatory under the text in force (see **[Managing processing activities](Managing-processing-activities)**). The result is indicative and does not replace the assessment of the controller or processor.
 
-For this reason, in practice, many organisations are still required to maintain the register, or choose to keep it as an accountability safeguard.
+For this reason, in practice, many organisations are still required to maintain the record, or choose to keep it as an accountability safeguard.
 
-## What they contain
+## What it contains
 
-For each processing activity, the register collects the information required by Article 30, including: the purposes of the processing, categories of data subjects and of personal data, categories of recipients, any transfers to third countries, retention periods and a general description of the security measures.
+For each processing activity, the record collects the information required by Article 30, including: the purposes of the processing, categories of data subjects and of personal data, categories of recipients, any transfers to third countries, retention periods and a general description of the security measures.
 
 ## How ropa30 helps you
 
-ropa30 provides a structure compliant with Article 30 and guides you in completing the required fields, with the ability to manage the **controller register** and the **processor register** separately, and to export the result in formats that are readable, printable and editable with external tools.
+ropa30 provides a structure compliant with Article 30 and guides you in completing the required fields, with the ability to manage the **controller's record** and the **processor's record** separately, and to export the result in formats that are readable, printable and editable with external tools.
 
 ropa30 is a support tool: it does not replace the legal assessment of the controller, the processor, the DPO or the privacy consultant.
 

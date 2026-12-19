@@ -17,7 +17,7 @@
 - [Getting started](Getting-started)
 - [Managing processing activities](Managing-processing-activities)
 - [Backup and restore](Backup-and-restore)
-- [Exporting the register](Exporting-the-register)
+- [Exporting the record](Exporting-the-register)
 - [Citing ROPA30](Citing-ROPA30)
 - [Accessibility](Accessibility)
 - [FAQ](FAQ-en)

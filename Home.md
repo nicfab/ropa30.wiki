@@ -22,7 +22,7 @@ Applicazione: **[ropa30.eu](https://ropa30.eu)**
 - **[Primi passi](Primi-passi)** — Avvio, dati nel browser, configurazione iniziale
 - **[Gestire i trattamenti](Gestire-i-trattamenti)** — Aggiungere, modificare ed eliminare le attività
 - **[Backup e ripristino](Backup-e-ripristino)** — Salvare e ripristinare i dati in formato JSON
-- **[Esportare il registro](Esportare-il-registro)** — Generare il registro in PDF, XLSX e ODS
+- **[Esportare il registro](Esportare-il-registro)** — Generare il registro in PDF, XLSX, ODS e Markdown
 - **[Domande frequenti](FAQ)** — Sicurezza dei dati e domande comuni
 - **[Accessibilità](Accessibilita)** — Standard di riferimento, verifiche e segnalazioni
 
@@ -42,7 +42,7 @@ Per questo è importante creare periodicamente un **backup JSON**.
 
 Il **backup JSON** serve a salvare e ripristinare i dati dell'applicazione.
 
-Gli **export PDF, XLSX e ODS** servono invece a produrre il registro in formato consultabile, stampabile o modificabile con strumenti esterni.
+Gli **export PDF, XLSX, ODS e Markdown** servono invece a produrre il registro in formato consultabile, stampabile o modificabile con strumenti esterni.
 
 Backup ed export hanno quindi funzioni diverse:
 

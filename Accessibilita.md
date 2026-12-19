@@ -26,10 +26,10 @@ Verifiche eseguite sulla versione 1.6.1, novembre 2026:
 ## Limiti noti
 
 - La lettura con lettore di schermo è stata eseguita con un lettore virtuale, che applica le regole standard ma non riproduce le differenze di comportamento tra i singoli lettori di schermo (per esempio VoiceOver o NVDA) e i browser.
-- L'accessibilità dei documenti esportati (PDF generato dal browser, XLSX, ODS) dipende anche dai programmi con cui vengono aperti e non è stata verificata.
+- L'accessibilità dei documenti esportati (PDF generato dal browser, XLSX, ODS, Markdown) dipende anche dai programmi con cui vengono aperti o convertiti e non è stata verificata. Il documento Markdown ha una struttura di titoli, elenchi e tabelle con righe di intestazione e dichiara la lingua nei metadati.
 
 ## Segnalazioni
 
 Se incontri un ostacolo, segnalalo aprendo una issue su [Codeberg](https://codeberg.org/nicfab/ropa30/issues) oppure con il pulsante **Email** in fondo all'applicazione. Indica la schermata, il browser e l'eventuale tecnologia assistiva che usi.
 
-Ultimo aggiornamento: 25 novembre 2026.
+Ultimo aggiornamento: 19 dicembre 2026.
