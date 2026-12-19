@@ -56,7 +56,7 @@ Il testo inserito nei campi è riportato così com'è: i simboli che in Markdown
 
 La verifica confronta ciascuna attività, e i dati dell'organizzazione che tiene il registro, con i contenuti richiesti dall'art. 30, secondo la mappatura della specifica dei dati di ropa30:
 
-- **Da completare** — è vuoto un contenuto che l'art. 30 richiede (per esempio, nel registro del titolare, le finalità o le categorie di destinatari), oppure una voce presente è incompleta (per esempio un trasferimento senza Paese di destinazione o un contitolare senza dati di contatto);
+- **Da completare** — è vuoto un contenuto che l'art. 30 richiede (per esempio, nel registro del titolare, le finalità o le categorie di destinatari), oppure un elemento presente è incompleto (per esempio un trasferimento senza Paese di destinazione o un contitolare senza dati di contatto);
 - **Da verificare** — è vuoto un contenuto che l'art. 30 richiede «ove possibile» (termini di conservazione, descrizione generale delle misure di sicurezza), oppure la garanzia di un trasferimento è ancora da verificare.
 
 L'assenza di contenuti richiesti solo «ove applicabile», come i contitolari o i trasferimenti verso Paesi terzi, non è segnalata. I testi dei modelli ancora da sostituire, indicati tra parentesi quadre (per esempio «[Inserire il nome del fornitore]»), sono considerati non compilati. Ogni elemento segnalato riporta la disposizione dell'art. 30 cui si riferisce. Il documento indica anche le traduzioni mancanti nella lingua dell'export.
